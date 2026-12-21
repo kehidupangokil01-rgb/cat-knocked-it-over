@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""The cat's statement on the mug, printed and saved as entry.txt.
+"""The cat's unrepentant excuse for the mug, printed and saved as entry.txt.
 
-The excuse: the bottom of the mug said shatterproof, so the cat checked
-the claim from the counter at 6:48. A crack is not damage, it is peer review.
+The excuse: the mug claimed to be shatterproof on its bottom, so the cat
+checked the claim from the counter at 6:48; the crack is peer review.
 """
 
 import os
 from pathlib import Path
+
 LINE = (
     "Your mug said 'shatterproof' on the bottom, so I checked from the counter at 6:48; "
     "that crack isn't damage, it's peer review."
@@ -16,7 +17,7 @@ CAP = 280
 
 def entry_text() -> str:
     """Return the one line, checked against the bounty cap."""
-    assert len(LINE) <= CAP, "one cool statement, no more"
+    assert len(LINE) <= CAP, "one line from the cat, no apology"
     assert "\n" not in LINE, "exactly one line"
     return LINE
 
